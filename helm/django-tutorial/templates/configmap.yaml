@@ -3,9 +3,9 @@ kind: ConfigMap
 metadata:
   name: {{ .Release.Name }}-config
 data:
-  DJANGO_DEBUG: {{ .Values.django.debug | quote }}
-  DJANGO_ALLOWED_HOSTS: {{ .Values.django.allowedHosts | quote }}
-  POSTGRES_HOST: {{ .Values.database.host | quote }}
-  POSTGRES_PORT: {{ .Values.database.port | quote }}
-  POSTGRES_DB: {{ .Values.database.name | quote }}
-  POSTGRES_USER: {{ .Values.database.user | quote }}
+  DEBUG: {{ .Values.django.debug | quote }}
+  ALLOWED_HOSTS: {{ .Values.django.allowedHosts | quote }}
+  DB_HOST: {{ .Values.database.host | quote }}
+  DB_PORT: {{ .Values.database.port | quote }}
+  DB_NAME: {{ .Values.database.name | quote }}
+  DB_USER: {{ .Values.database.user | quote }}
