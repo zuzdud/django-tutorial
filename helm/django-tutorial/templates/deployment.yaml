@@ -33,10 +33,10 @@ spec:
             - name: SECRET_KEY
               valueFrom:
                 secretKeyRef:
-                  name: {{ .Values.secret.djangoSecretKey }}
-                  key: DJANGO_SECRET_KEY
+                  name: {{ .Values.secret.django.name }}
+                  key: {{ .Values.secret.django.key }}
             - name: DB_PASSWORD
               valueFrom:
                 secretKeyRef:
-                  name: {{ .Values.secret.name }}
-                  key: {{ .Values.secret.passwordKey }}
+                  name: {{ .Values.secret.postgresql.name }}
+                  key: {{ .Values.secret.postgresql.key }}
